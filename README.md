@@ -11,10 +11,10 @@ Analyze customer behavior and seasonal booking trends.
 Generate business recommendations to improve revenue management.
 
 ## Dataset Summary
-Original observations: 119,390
-Final observations: 73,167
-Original variables: 32
-Engineered features: 45
+- Original observations: 119,390
+- Final observations: 73,167
+- Original variables: 32
+- Engineered features: 45
 
 ## Workflow
 
