@@ -19,20 +19,28 @@ Engineered features: 45
 ## Workflow
 
 Business Understanding
+
         ↓
 Data Cleaning
+
         ↓
 Feature Engineering
+
         ↓
 Exploratory Data Analysis
+
         ↓
 SQL Business Analysis
+
         ↓
 Machine Learning
+
         ↓
 Model Evaluation
+
         ↓
 Business Recommendations
+
 
 ## Key Achievements
 Cleaned and prepared over 119,000 booking records.
